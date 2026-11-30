@@ -28,7 +28,7 @@ object Dependencies {
     def scalaJsDom        = "2.6.0"
     def scalaJsReact      = "2.1.1"
     def scalaLogging      = "3.9.5"
-    def testState         = "3.1.0"
+    def testState         = "3.2.0"
     def univEq            = "2.0.1"
 
     // Internal
